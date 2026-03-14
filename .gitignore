@@ -1,0 +1,24 @@
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+
+# Java 编译产物
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+
+# 前端依赖
+node_modules/
+
+# 日志
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
